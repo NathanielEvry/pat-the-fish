@@ -1,0 +1,8 @@
+# secrets: WiFi + OTA password live here, never committed
+pat/include/secrets.h
+# build output / tooling
+.pio/
+.venv/
+__pycache__/
+# factory firmware image (vendor binary, 4 MB) stays local
+backup/
